@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "noEmit": false, "module": "NodeNext", "moduleResolution": "NodeNext", "rootDir": "src/core", "outDir": ".build/core", "types": [] },
+  "include": ["src/core"]
+}

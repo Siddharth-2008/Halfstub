@@ -1,0 +1,108 @@
+@layer components {
+  /* ================= 2D / 3D toggle and the map card ================= */
+  .map-card__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-3); margin-block-end: var(--space-2); }
+  .map-card__head h2 { margin: 0; }
+  .view-toggle { display: inline-flex; border: 1.5px solid var(--line-strong); border-radius: var(--radius-pill); overflow: hidden; background: #fff; }
+  .view-toggle button { min-block-size: 2.5rem; padding: 0.4rem 1.1rem; border: 0; background: transparent; font-weight: 700; cursor: pointer; }
+  .view-toggle button[aria-pressed="true"] { background: var(--hs-ink); color: #fff; }
+  .view-toggle button:disabled { color: var(--muted); cursor: not-allowed; }
+  .seats-main .map-card { padding: var(--space-4); }
+  @media (min-width: 40rem) { .seats-main .map-card { padding: var(--space-5); } }
+
+  /* ================= the chair icon and its states (used by seats and the legend) ================= */
+  .seat, .legend__seat { --c-back: #c3ccd1; --c-seat: #d5dbde; --c-arm: #3a3436; --edge: #6b7a7e; }
+  :is(.seat, .legend__seat)[data-tier="2"] { --edge: #a8700a; }
+  :is(.seat, .legend__seat)[data-tier="3"] { --edge: #b0385c; }
+  .chair { inline-size: 100%; block-size: 100%; overflow: visible; }
+  .chair__back { fill: var(--c-back); stroke: var(--edge); stroke-width: 2.4; }
+  .chair__seat { fill: var(--c-seat); stroke: var(--edge); stroke-width: 1.2; }
+  .chair__arm { fill: var(--c-arm); }
+  /* categories also differ in SHAPE: a taller chair for category 2, a wider recliner for category 3 */
+  :is(.seat, .legend__seat)[data-tier="2"] .chair { transform: scaleY(1.1); transform-origin: 50% 100%; }
+  :is(.seat, .legend__seat)[data-tier="3"] .chair { transform: scale(1.14, 1.1); transform-origin: 50% 100%; }
+  :is(.seat, .legend__seat)[data-tier="3"] .chair__arm { fill: #6a2740; }
+  [data-status="selected"] { --c-back: #f25c2a; --c-seat: #ff8a5c; --c-arm: #7a2a2a; --edge: #1d1214; }
+  [data-status="booked"] { --c-back: #5a5254; --c-seat: #6f6769; --c-arm: #2a2527; --edge: #3a3436; }
+  [data-status="held"] { --c-back: #f4b03e; --c-seat: #f8cc7c; --c-arm: #8a5a10; --edge: #a8700a; }
+  [data-status="unavailable"] { --c-back: transparent; --c-seat: transparent; --c-arm: transparent; --edge: #8a9496; }
+
+  /* ================= 2D seat map ================= */
+  .seatmap-scroll { container-type: inline-size; overflow-x: auto; display: grid; padding-block: var(--space-3); }
+  .stage { justify-self: center; inline-size: min(100%, 32rem); margin-block-end: var(--space-5); text-align: center; border-block-start: 4px solid var(--hs-amber); border-radius: 50% 50% 0 0 / 1.4rem 1.4rem 0 0; padding-block: 0.6rem;
+    background: linear-gradient(to bottom, rgb(255 217 138 / 0.6), transparent); box-shadow: 0 -18px 40px -10px rgb(244 176 62 / 0.45); font: 700 0.72rem var(--font-display); letter-spacing: 0.28em; text-transform: uppercase; color: #4a4337; }
+  .seatmap { --gap: 0.15rem; --aisle: clamp(0.8rem, 5cqi, 2.2rem); --label: 1.2rem; --seat-min: 1.55rem; --seat-max: 2.7rem;
+    --seat: clamp(var(--seat-min), calc((100cqi - 2 * var(--label) - var(--aisles) * var(--aisle) - var(--cols) * var(--gap) - 2rem) / var(--cols)), var(--seat-max));
+    min-inline-size: calc(var(--cols) * (var(--seat-min) + var(--gap)) + var(--aisles) * var(--aisle) + 2 * var(--label) + 2rem); justify-self: center; padding-block-end: 0.5rem; }
+  .seatmap__band { margin: 0.9rem 0 0.35rem; text-align: center; font-size: 0.74rem; font-weight: 700; color: var(--muted); }
+  .seat-row { display: flex; justify-content: center; align-items: center; gap: var(--aisle); margin-block-end: calc(var(--gap) + 0.35rem); }
+  .seat-row__label { inline-size: var(--label); text-align: center; font-size: 0.74rem; font-weight: 800; color: var(--muted); }
+  .seat-row__label:first-child { margin-inline-end: calc(var(--aisle) * -0.5); position: sticky; inset-inline-start: 0; z-index: 2; background: var(--surface); }
+  .seat-row__label:last-child { margin-inline-start: calc(var(--aisle) * -0.5); }
+  .seat-block { display: flex; gap: var(--gap); }
+
+  .seat { position: relative; flex: none; inline-size: var(--seat); block-size: calc(var(--seat) * 1.02); padding: 0; border: 0; background: none; cursor: pointer; color: var(--text);
+    transform: translateY(calc(var(--t, 0) * var(--t, 0) * -0.6rem)) rotate(calc(var(--t, 0) * 5deg)); transition: transform 0.18s; }
+  .seat:hover:not([aria-disabled="true"]) { transform: translateY(calc(var(--t, 0) * var(--t, 0) * -0.6rem - 3px)) rotate(calc(var(--t, 0) * 5deg)); }
+  .seat__number { position: absolute; inset: 12% 0 auto; text-align: center; font: 800 calc(var(--seat) * 0.3) var(--font-text); color: #1e2a2e; pointer-events: none; }
+  .seat[data-status="selected"] .seat__number, .seat[data-status="held"] .seat__number { color: #1d1214; }
+  .seat[data-status="booked"] .seat__number { color: #e8e4de; text-decoration: line-through; }
+  .seat[data-status="unavailable"] .seat__number { color: #6d7678; }
+  .seat:focus-visible { outline: 3px solid var(--hs-ink); outline-offset: 2px; border-radius: 8px; box-shadow: 0 0 0 5px #fff; z-index: 3; }
+  .seat[aria-disabled="true"] { cursor: not-allowed; }
+  /* shape cues: a tick, a cross, a dashed outline, a W badge, a star. Colour is never the only signal. */
+  .seat[data-status="selected"]::after { content: "✓"; position: absolute; inset: -0.4rem -0.3rem auto auto; display: grid; place-items: center; inline-size: 0.95rem; block-size: 0.95rem; border-radius: 50%; background: var(--hs-velvet); color: #fff; font-size: 0.62rem; line-height: 1; z-index: 2; }
+  .seat[data-status="booked"]::before { content: ""; position: absolute; inset: 8% 6%; background: linear-gradient(135deg, transparent 46%, #e8e4de 47% 53%, transparent 54%); z-index: 1; pointer-events: none; }
+  .seat[data-status="held"] { outline: 2px dashed #a8700a; outline-offset: 1px; border-radius: 8px; }
+  .seat[data-status="unavailable"] { outline: 2px dashed #8a9496; outline-offset: 1px; border-radius: 8px; }
+  .seat[data-kind="accessible"]::after { content: "W"; position: absolute; inset: auto -0.3rem -0.2rem auto; display: grid; place-items: center; inline-size: 0.95rem; block-size: 0.95rem; border-radius: 50%; background: #1f5f99; color: #fff; font-size: 0.55rem; font-weight: 800; z-index: 2; }
+  .seat[data-kind="accessible"][data-status="selected"]::after { content: "✓"; background: var(--hs-velvet); }
+  .seat.is-suggested { outline: 3px solid var(--hs-ink); outline-offset: 2px; border-radius: 8px; }
+  .seat.is-suggested::before { content: "★"; position: absolute; inset: -0.55rem auto auto -0.35rem; z-index: 3; display: grid; place-items: center; inline-size: 0.95rem; block-size: 0.95rem; border-radius: 50%; background: var(--hs-beam); color: var(--hs-velvet); font-size: 0.6rem; }
+
+  /* ================= legend swatches ================= */
+  .legend__seat { display: inline-block; position: relative; inline-size: 1.7rem; block-size: 1.7rem; flex: none; }
+  .legend__seat[data-status="booked"]::before { content: ""; position: absolute; inset: 8% 6%; background: linear-gradient(135deg, transparent 46%, #e8e4de 47% 53%, transparent 54%); z-index: 1; }
+  .legend__seat[data-status="selected"]::after { content: "✓"; position: absolute; inset: -0.35rem -0.25rem auto auto; display: grid; place-items: center; inline-size: 0.85rem; block-size: 0.85rem; border-radius: 50%; background: var(--hs-velvet); color: #fff; font-size: 0.55rem; }
+  .legend__seat[data-status="held"] { outline: 2px dashed #a8700a; outline-offset: 1px; border-radius: 6px; }
+  .legend__seat[data-status="unavailable"] { outline: 2px dashed #8a9496; outline-offset: 1px; border-radius: 6px; }
+  .legend__seat[data-kind="accessible"]::after { content: "W"; position: absolute; inset: auto -0.3rem -0.2rem auto; display: grid; place-items: center; inline-size: 0.85rem; block-size: 0.85rem; border-radius: 50%; background: #1f5f99; color: #fff; font-size: 0.5rem; font-weight: 800; }
+  .legend__seat--suggested { outline: 3px solid var(--hs-ink); outline-offset: 2px; border-radius: 6px; }
+  .legend__seat--suggested::before { content: "★"; position: absolute; inset: -0.45rem auto auto -0.3rem; display: grid; place-items: center; inline-size: 0.85rem; block-size: 0.85rem; border-radius: 50%; background: var(--hs-beam); color: var(--hs-velvet); font-size: 0.55rem; }
+
+  /* ================= seat information panel ================= */
+  .seat-panel { margin-block-start: var(--space-3); padding: var(--space-3) var(--space-4); background: var(--bg); border: 1px solid var(--line); border-radius: 12px; display: grid; gap: var(--space-1); min-block-size: 5.5rem; font-size: var(--step--1); }
+  .seat-panel__id { font: 800 var(--step-0) var(--font-display); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+  .seat-panel__status { font: 700 0.72rem var(--font-text); padding: 0.1rem 0.6rem; border-radius: var(--radius-pill); background: rgb(30 42 46 / 0.1); text-transform: capitalize; }
+  .seat-panel__status--available { background: #d6efe0; color: #12452c; } .seat-panel__status--selected { background: #ffd9c8; color: #7a2a00; }
+  .seat-panel__status--booked, .seat-panel__status--unavailable { background: #e3e3de; color: #3a3436; } .seat-panel__status--held { background: #ffe9b8; color: #5b3d00; }
+  .seat-panel__view { display: grid; grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr)); gap: var(--space-1) var(--space-3); margin-block-start: var(--space-1); }
+  .seat-panel__view dt { color: var(--muted); font-size: 0.72rem; font-weight: 700; } .seat-panel__view dd { font-weight: 800; margin: 0; }
+  .seat-panel__sum { color: var(--muted); }
+
+  /* ================= the 3D auditorium ================= */
+  .auditorium { display: grid; gap: var(--space-3); }
+  .auditorium__canvas { position: relative; inline-size: 100%; block-size: clamp(22rem, 66vh, 42rem); border-radius: var(--radius-m); overflow: hidden; background: #120b0d; touch-action: none; outline-offset: 3px; }
+  .auditorium__canvas.is-focused { outline: 3px solid var(--hs-ink); }
+  .auditorium__canvas canvas { display: block; inline-size: 100% !important; block-size: 100% !important; }
+  .seat-panel--3d { position: absolute; inset: auto auto 0.75rem 0.75rem; max-inline-size: min(16rem, 60%); margin: 0; min-block-size: 0; background: rgb(29 18 20 / 0.93); color: var(--hs-paper); border-color: rgb(255 255 255 / 0.18); box-shadow: 0 10px 30px -10px rgb(0 0 0 / 0.7); pointer-events: none; }
+  .seat-panel--3d .seat-panel__view dt, .seat-panel--3d .seat-panel__sum { color: #cfc9be; }
+  .seat-panel--3d .seat-panel__status { background: rgb(255 255 255 / 0.16); color: #fff; }
+  .minimap { position: absolute; inset: auto 0.75rem 0.75rem auto; inline-size: 8.5rem; padding: 0.4rem; background: rgb(29 18 20 / 0.86); border: 1px solid rgb(255 255 255 / 0.18); border-radius: 10px; }
+  .minimap__screen { fill: #ffd98a; }
+  .minimap__seat { fill: #a4afb5; cursor: pointer; }
+  .minimap__seat[data-status="selected"] { fill: #f25c2a; stroke: #fff; stroke-width: 0.18; }
+  .minimap__seat[data-status="booked"] { fill: #4a4245; } .minimap__seat[data-status="held"] { fill: #f4b03e; } .minimap__seat[data-status="unavailable"] { fill: none; stroke: #8a9496; stroke-width: 0.15; }
+  .minimap__seat[data-hl] { stroke: #ffd98a; stroke-width: 0.22; } .minimap__seat[data-cursor] { stroke: #fff; stroke-width: 0.3; }
+  .auditorium__controls { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .auditorium__hint { color: var(--muted); font-size: var(--step--1); }
+  .hall-tag { display: inline-block; padding: 0.1rem 0.5rem; border-radius: var(--radius-pill); background: rgb(18 11 13 / 0.78); color: #f4efe4; font: 800 0.72rem var(--font-text); white-space: nowrap; pointer-events: none; user-select: none; }
+  .hall-tag--screen { background: transparent; letter-spacing: 0.4em; font-family: var(--font-display); color: #cfe0ff; font-size: 0.8rem; }
+  .hall-tag--band { background: rgb(244 176 62 / 0.9); color: #1d1214; }
+  .hall-tag--aisle { background: rgb(255 255 255 / 0.14); font-weight: 700; }
+  @media (max-width: 40rem) {
+    .auditorium__canvas { block-size: min(62vh, 30rem); }
+    .minimap { inline-size: 6rem; }
+    .seat-panel--3d { max-inline-size: 11rem; padding: var(--space-2) var(--space-3); }
+    .seat-panel--3d .seat-panel__view { display: none; }
+  }
+}

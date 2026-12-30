@@ -1,0 +1,57 @@
+/* Declares layer order once. Later layers win over earlier ones regardless of selector specificity. */
+@layer reset, tokens, base, layout, components, themes, effects, motion;
+
+/* Self-hosted variable fonts (no external service). font-display: swap shows fallback text immediately. */
+@font-face {
+  font-family: "Anybody";
+  src: url("./assets/fonts/anybody-latin-variable.woff2") format("woff2");
+  font-weight: 100 900; font-stretch: 50% 150%; font-display: swap;
+}
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("./assets/fonts/hanken-grotesk-latin-variable.woff2") format("woff2");
+  font-weight: 100 900; font-display: swap;
+}
+
+/* Registered custom properties can be transitioned and animated. They drive the flashlight and the sunset. */
+@property --x { syntax: "<percentage>"; inherits: true; initial-value: 72%; }
+@property --y { syntax: "<percentage>"; inherits: true; initial-value: 46%; }
+@property --r { syntax: "<percentage>"; inherits: true; initial-value: 15%; }
+@property --sky-a { syntax: "<color>"; inherits: true; initial-value: #F7C15A; }
+@property --sky-b { syntax: "<color>"; inherits: true; initial-value: #F2894A; }
+
+@layer tokens {
+  :root {
+    /* Brand palette (see docs/brand-identity.md for measured contrast) */
+    --hs-velvet: #1D1214;  --hs-velvet-raised: #2A1A1D;  --hs-beam: #FFD98A;
+    --hs-persimmon: #F25C2A;  --hs-amber: #F4B03E;  --hs-rose: #E86C8D;  --hs-ember: #7A2A2A;
+    --hs-paper: #ECEEE6;  --hs-ink: #1E2A2E;
+    --hs-link-on-paper: #A8340E;   /* Persimmon fails as text on paper (2.83:1); this darker tone passes */
+
+    --font-display: "Anybody", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    --font-text: "Hanken Grotesk", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+
+    /* Fluid type scale, ratio about 1.25 */
+    --step--1: clamp(0.82rem, 0.8rem + 0.1vw, 0.9rem);
+    --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+    --step-1: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+    --step-2: clamp(1.56rem, 1.35rem + 1vw, 2.1rem);
+    --step-3: clamp(2rem, 1.5rem + 2.2vw, 3.2rem);
+    --step-4: clamp(2rem, 1.1rem + 4.6vw, 5.2rem);
+
+    /* Spacing scale */
+    --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+    --space-5: 1.5rem; --space-6: 2rem; --space-7: 3rem; --space-8: 4.5rem;
+
+    /* Exactly three radii, plus the ticket notch */
+    --radius-s: 4px; --radius-m: 14px; --radius-pill: 999px; --notch: 0.9rem;
+
+    --gutter: clamp(1rem, 4vw, 2.5rem);
+    --page-width: 74rem;
+    --measure: 68ch;
+
+    --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+    /* Spring-like overshoot, written as a piecewise-linear easing function */
+    --ease-spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1 100%);
+  }
+}

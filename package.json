@@ -1,0 +1,40 @@
+{
+  "name": "halfstub-react",
+  "version": "4.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HALFSTUB Module 4: React, TypeScript and an interactive 3D auditorium. Frontend-only academic project PS-25.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "build:core": "tsc -p tsconfig.core.json",
+    "test:unit": "npm run build:core && node --test tests/unit.test.mjs",
+    "test:e2e": "node tests/e2e.test.mjs",
+    "check": "npm run typecheck && npm run build && npm run test:unit && npm run test:e2e"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "axe-core": "^4.14.1",
+    "jsqr": "^1.4.0",
+    "pngjs": "^7.0.0",
+    "puppeteer-core": "^26.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vnu-jar": "^26.12.22"
+  }
+}

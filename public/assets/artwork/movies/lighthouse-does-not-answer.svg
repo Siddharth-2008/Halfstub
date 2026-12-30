@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="t"><title id="t">Poster for The Lighthouse Does Not Answer</title>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071a1f"/><stop offset=".7" stop-color="#173c42"/><stop offset="1" stop-color="#0c2328"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFD98A" stop-opacity=".95"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></linearGradient></defs>
+<rect width="600" height="900" fill="url(#sky)"/>
+<circle cx="470" cy="170" r="46" fill="#dfe8e2" opacity=".9"/><circle cx="486" cy="160" r="46" fill="#0b2227"/>
+<polygon points="196,330 600,170 600,420" fill="url(#beam)"/>
+<path d="M0 640 Q75 620 150 640 T300 640 T450 640 T600 640 V900 H0Z" fill="#0b2a31"/>
+<path d="M0 700 Q75 680 150 700 T300 700 T450 700 T600 700 V900 H0Z" fill="#081f25"/>
+<path d="M0 770 Q75 750 150 770 T300 770 T450 770 T600 770 V900 H0Z" fill="#061519"/>
+<path d="M120 640 L150 700 H250 L225 640Z" fill="#031012"/>
+<polygon points="168,640 182,360 214,360 228,640" fill="#e8e4d6"/>
+<polygon points="171,560 225,560 227,600 169,600" fill="#9b2f24"/><polygon points="176,470 218,470 220,510 174,510" fill="#9b2f24"/>
+<rect x="172" y="338" width="46" height="24" fill="#1a1f20"/><rect x="180" y="341" width="30" height="18" fill="#FFD98A"/>
+<polygon points="168,338 195,312 222,338" fill="#1a1f20"/>
+<text x="40" y="805" fill="#ECEEE6" font-size="52" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">THE LIGHTHOUSE</text>
+<text x="40" y="855" fill="#F4B03E" font-size="52" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">DOES NOT ANSWER</text></svg>

@@ -1,0 +1,811 @@
+[
+  {
+    "id": "hall-standard",
+    "name": "Standard hall",
+    "stageLabel": "Screen",
+    "categories": {
+      "front": {
+        "label": "Front",
+        "price": 150
+      },
+      "prime": {
+        "label": "Prime",
+        "price": 220
+      },
+      "premium": {
+        "label": "Premium recliner",
+        "price": 320
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "front"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "front"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "I",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "J",
+        "seats": 12,
+        "aisleAfter": [
+          6
+        ],
+        "category": "premium"
+      }
+    ],
+    "accessibleSeats": [
+      "J1",
+      "J12"
+    ],
+    "blockedSeats": [
+      "D12",
+      "E12",
+      "H12"
+    ]
+  },
+  {
+    "id": "hall-small",
+    "name": "Small hall",
+    "stageLabel": "Screen",
+    "categories": {
+      "front": {
+        "label": "Front",
+        "price": 120
+      },
+      "prime": {
+        "label": "Prime",
+        "price": 170
+      },
+      "premium": {
+        "label": "Premium",
+        "price": 250
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "front"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "front"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 10,
+        "aisleAfter": [
+          5
+        ],
+        "category": "premium"
+      }
+    ],
+    "accessibleSeats": [
+      "H1",
+      "H10"
+    ],
+    "blockedSeats": [
+      "E10"
+    ]
+  },
+  {
+    "id": "hall-large",
+    "name": "Large hall",
+    "stageLabel": "Screen",
+    "categories": {
+      "front": {
+        "label": "Front",
+        "price": 180
+      },
+      "prime": {
+        "label": "Prime",
+        "price": 260
+      },
+      "premium": {
+        "label": "Premium recliner",
+        "price": 380
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "front"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "front"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "front"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "K",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "L",
+        "seats": 14,
+        "aisleAfter": [
+          4,
+          10
+        ],
+        "category": "premium"
+      }
+    ],
+    "accessibleSeats": [
+      "L1",
+      "L14"
+    ],
+    "blockedSeats": [
+      "F14",
+      "G1"
+    ]
+  },
+  {
+    "id": "event-lantern",
+    "name": "Lantern Hall",
+    "stageLabel": "Stage",
+    "categories": {
+      "front": {
+        "label": "Front stalls",
+        "price": 1199
+      },
+      "circle": {
+        "label": "Circle",
+        "price": 799
+      },
+      "stalls": {
+        "label": "Rear stalls",
+        "price": 499
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "front"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "front"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "front"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "circle"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "circle"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "circle"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "stalls"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "stalls"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "stalls"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "stalls"
+      },
+      {
+        "label": "K",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "stalls"
+      },
+      {
+        "label": "L",
+        "seats": 14,
+        "aisleAfter": [
+          7
+        ],
+        "category": "stalls"
+      }
+    ],
+    "accessibleSeats": [
+      "L1",
+      "L14"
+    ],
+    "blockedSeats": [
+      "G7"
+    ]
+  },
+  {
+    "id": "event-veena",
+    "name": "Veena House Auditorium",
+    "stageLabel": "Stage",
+    "categories": {
+      "premium": {
+        "label": "Premium",
+        "price": 1800
+      },
+      "prime": {
+        "label": "Prime",
+        "price": 1200
+      },
+      "standard": {
+        "label": "Standard",
+        "price": 600
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "B",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "C",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "D",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "F",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "G",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "H",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "I",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "J",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "prime"
+      },
+      {
+        "label": "K",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "standard"
+      },
+      {
+        "label": "L",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "standard"
+      },
+      {
+        "label": "M",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "standard"
+      },
+      {
+        "label": "N",
+        "seats": 16,
+        "aisleAfter": [
+          4,
+          12
+        ],
+        "category": "standard"
+      }
+    ],
+    "accessibleSeats": [
+      "N1",
+      "N16"
+    ],
+    "blockedSeats": [
+      "H8",
+      "H9"
+    ]
+  },
+  {
+    "id": "event-arena",
+    "name": "Meridian Indoor Arena",
+    "stageLabel": "Court",
+    "categories": {
+      "courtside": {
+        "label": "Courtside",
+        "price": 3000
+      },
+      "lower": {
+        "label": "Lower stand",
+        "price": 1000
+      },
+      "upper": {
+        "label": "Upper stand",
+        "price": 350
+      }
+    },
+    "rows": [
+      {
+        "label": "A",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "courtside"
+      },
+      {
+        "label": "B",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "courtside"
+      },
+      {
+        "label": "C",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "courtside"
+      },
+      {
+        "label": "D",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "lower"
+      },
+      {
+        "label": "E",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "lower"
+      },
+      {
+        "label": "F",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "lower"
+      },
+      {
+        "label": "G",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "lower"
+      },
+      {
+        "label": "H",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "lower"
+      },
+      {
+        "label": "I",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "lower"
+      },
+      {
+        "label": "J",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "lower"
+      },
+      {
+        "label": "K",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      },
+      {
+        "label": "L",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      },
+      {
+        "label": "M",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      },
+      {
+        "label": "N",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      },
+      {
+        "label": "O",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      },
+      {
+        "label": "P",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      },
+      {
+        "label": "Q",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      },
+      {
+        "label": "R",
+        "seats": 20,
+        "aisleAfter": [
+          5,
+          15
+        ],
+        "category": "upper"
+      }
+    ],
+    "accessibleSeats": [
+      "R1",
+      "R20"
+    ],
+    "blockedSeats": [
+      "K10",
+      "K11"
+    ]
+  }
+]
