@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="t"><title id="t">Poster for Orbit Garage</title>
+<rect width="600" height="900" fill="#E9B44C"/>
+<g fill="none" stroke="#1D1214" stroke-width="5"><ellipse cx="300" cy="400" rx="270" ry="95" transform="rotate(-24 300 400)"/><ellipse cx="300" cy="400" rx="210" ry="70" transform="rotate(-24 300 400)"/><ellipse cx="300" cy="400" rx="150" ry="46" transform="rotate(-24 300 400)"/></g>
+<circle cx="300" cy="400" r="78" fill="#1F6F78"/><path d="M232 372a78 78 0 0 1 136 0 100 100 0 0 0-136 0Z" fill="#2f9aa5"/>
+<circle cx="520" cy="262" r="20" fill="#F25C2A"/><circle cx="82" cy="540" r="14" fill="#1D1214"/>
+<g fill="#1D1214"><rect x="0" y="640" width="600" height="260"/></g>
+<g fill="#E9B44C"><rect x="30" y="662" width="540" height="22"/><rect x="30" y="700" width="540" height="22"/><rect x="30" y="738" width="540" height="22"/></g>
+<g transform="rotate(-38 480 560)"><rect x="470" y="470" width="22" height="170" fill="#F25C2A"/><path d="M455 470a22 22 0 1 1 52 0v26h-14v-18a8 8 0 0 0-24 0v18h-14Z" fill="#F25C2A"/></g>
+<text x="36" y="108" fill="#1D1214" font-size="118" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">ORBIT</text>
+<text x="36" y="826" fill="#E9B44C" font-size="92" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">GARAGE</text></svg>

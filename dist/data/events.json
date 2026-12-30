@@ -1,0 +1,173 @@
+[
+  {
+    "id": "ev-golden-hour",
+    "slug": "golden-hour-sessions",
+    "title": "Golden Hour Sessions",
+    "category": "Music",
+    "type": "Open-air concert",
+    "city": "Hyderabad",
+    "venueId": "vn-marigold-lawns",
+    "start": "2026-12-19T17:30:00+05:30",
+    "end": "2026-12-19T21:30:00+05:30",
+    "dateLabel": "Saturday 19 December 2026, 5:30 pm to 9:30 pm",
+    "language": "Telugu, Hindi and instrumental",
+    "priceFrom": 799,
+    "priceTo": 2499,
+    "seating": "General admission lawn and reserved terrace",
+    "organizer": "Dusk Collective",
+    "summary": "Four acoustic sets timed to the hour before sunset, on a lawn that faces west.",
+    "image": "assets/artwork/events/golden-hour-sessions.svg",
+    "imageAlt": "Artwork: a large pale sun setting over silhouetted speaker towers and a crowd, with a string of lights across an orange and pink sky.",
+    "booking": "tickets",
+    "tiers": [
+      {
+        "id": "lawn",
+        "label": "Lawn pass",
+        "price": 799,
+        "note": "General admission on the lawn. Bring a mat."
+      },
+      {
+        "id": "terrace",
+        "label": "Terrace pass",
+        "price": 1499,
+        "note": "Raised terrace with a better view."
+      },
+      {
+        "id": "front",
+        "label": "Front terrace pass",
+        "price": 2499,
+        "note": "First two terrace rows."
+      }
+    ]
+  },
+  {
+    "id": "ev-food-walk",
+    "slug": "krishna-riverfront-food-walk",
+    "title": "Krishna Riverfront Food Walk",
+    "category": "Food and culture",
+    "type": "Festival",
+    "city": "Vijayawada",
+    "venueId": "vn-esplanade",
+    "start": "2027-01-08T16:00:00+05:30",
+    "end": "2027-01-10T22:00:00+05:30",
+    "dateLabel": "Friday 8 to Sunday 10 January 2027, 4 pm to 10 pm daily",
+    "language": "Telugu and English",
+    "priceFrom": 150,
+    "priceTo": 450,
+    "seating": "Walk-in, no assigned seats",
+    "organizer": "Thali and Thunder Events",
+    "summary": "Forty stalls along a lantern-lit riverside path, with a tasting card that lets you try one dish from each section.",
+    "image": "assets/artwork/events/krishna-riverfront-food-walk.svg",
+    "imageAlt": "Artwork: glowing lanterns floating over a dark teal river beneath a row of bridge arches.",
+    "booking": "tickets",
+    "tiers": [
+      {
+        "id": "entry",
+        "label": "Entry",
+        "price": 150,
+        "note": "Walk-in entry for one person."
+      },
+      {
+        "id": "tasting",
+        "label": "Entry + tasting card",
+        "price": 450,
+        "note": "One dish from each of the ten sections."
+      }
+    ]
+  },
+  {
+    "id": "ev-lantern-comedy",
+    "slug": "lantern-comedy-night",
+    "title": "Lantern Comedy Night",
+    "category": "Comedy",
+    "type": "Stand-up show",
+    "city": "Bengaluru",
+    "venueId": "vn-lantern-hall",
+    "start": "2026-12-18T20:00:00+05:30",
+    "end": "2026-12-18T22:15:00+05:30",
+    "dateLabel": "Friday 18 December 2026, 8 pm",
+    "language": "English and Kannada",
+    "priceFrom": 499,
+    "priceTo": 1199,
+    "seating": "Reserved seating",
+    "organizer": "Backroom Mic Society",
+    "summary": "Five comics, one stool and a single spotlight. The set list is decided by a coin toss at the door.",
+    "image": "assets/artwork/events/lantern-comedy-night.svg",
+    "imageAlt": "Artwork: a spotlight cone falling on a microphone stand and stool in front of a dark brick wall hung with bulbs.",
+    "booking": "seats",
+    "layoutId": "event-lantern"
+  },
+  {
+    "id": "ev-chilli-fair",
+    "slug": "red-chilli-craft-fair",
+    "title": "Red Chilli Craft Fair",
+    "category": "Culture",
+    "type": "Market",
+    "city": "Guntur",
+    "venueId": "vn-mirchi-yard",
+    "start": "2026-12-26T10:00:00+05:30",
+    "end": "2026-12-27T20:00:00+05:30",
+    "dateLabel": "Saturday 26 and Sunday 27 December 2026, 10 am to 8 pm",
+    "language": "Telugu and English",
+    "priceFrom": 99,
+    "priceTo": 99,
+    "seating": "Walk-in, no assigned seats",
+    "organizer": "Kondapalli Makers Guild",
+    "summary": "Sixty makers selling textiles, toys, pottery and spice blends, with live block-printing demonstrations.",
+    "image": "assets/artwork/events/red-chilli-craft-fair.svg",
+    "imageAlt": "Artwork: a block-print pattern of red chillies with green stems on a cream ground, with the title set in a black panel.",
+    "booking": "tickets",
+    "tiers": [
+      {
+        "id": "entry",
+        "label": "Entry",
+        "price": 99,
+        "note": "Two-day entry for one person."
+      }
+    ]
+  },
+  {
+    "id": "ev-strings-mridangam",
+    "slug": "strings-and-mridangam",
+    "title": "Strings and Mridangam",
+    "category": "Music",
+    "type": "Concert",
+    "city": "Bengaluru",
+    "venueId": "vn-veena-house",
+    "start": "2027-01-03T18:30:00+05:30",
+    "end": "2027-01-03T21:00:00+05:30",
+    "dateLabel": "Sunday 3 January 2027, 6:30 pm",
+    "language": "Instrumental",
+    "priceFrom": 600,
+    "priceTo": 1800,
+    "seating": "Reserved seating",
+    "organizer": "Sruti and Swing Collective",
+    "summary": "A Carnatic violin trio and a jazz rhythm section trade phrases across one long evening.",
+    "image": "assets/artwork/events/strings-and-mridangam.svg",
+    "imageAlt": "Artwork: flowing gold, orange and pink lines like instrument strings crossing a dark ground beside a mridangam drum.",
+    "booking": "seats",
+    "layoutId": "event-veena"
+  },
+  {
+    "id": "ev-kabaddi-final",
+    "slug": "kabaddi-league-final-night",
+    "title": "Kabaddi League Final Night",
+    "category": "Sports",
+    "type": "Match",
+    "city": "Hyderabad",
+    "venueId": "vn-meridian-arena",
+    "start": "2027-01-16T19:00:00+05:30",
+    "end": "2027-01-16T22:00:00+05:30",
+    "dateLabel": "Saturday 16 January 2027, 7 pm",
+    "language": "Commentary in Telugu and English",
+    "priceFrom": 350,
+    "priceTo": 3000,
+    "seating": "Reserved seating across stands and courtside",
+    "organizer": "Southern Raid League",
+    "summary": "The fictional league's deciding match, played under floodlights with courtside seating on three sides.",
+    "image": "assets/artwork/events/kabaddi-league-final.svg",
+    "imageAlt": "Artwork: an overhead view of a kabaddi court with a central circle, floodlight beams, and three player silhouettes.",
+    "booking": "seats",
+    "layoutId": "event-arena"
+  }
+]

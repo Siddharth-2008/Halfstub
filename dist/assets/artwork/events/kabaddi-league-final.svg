@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t"><title id="t">Artwork for the Kabaddi League Final Night</title>
+<rect width="900" height="600" fill="#C58A4B"/>
+<g fill="#b87b3e"><rect y="0" width="900" height="75"/><rect y="150" width="900" height="75"/><rect y="300" width="900" height="75"/><rect y="450" width="900" height="75"/></g>
+<g fill="none" stroke="#ECEEE6" stroke-width="8"><rect x="60" y="70" width="780" height="460"/><line x1="450" y1="70" x2="450" y2="530"/><line x1="270" y1="70" x2="270" y2="530"/><line x1="630" y1="70" x2="630" y2="530"/></g>
+<circle cx="450" cy="300" r="62" fill="#1D1214"/><circle cx="450" cy="300" r="62" fill="none" stroke="#F25C2A" stroke-width="8"/>
+<polygon points="260,70 640,70 840,530 60,530" fill="#1D1214" opacity=".18"/>
+<g fill="#FFD98A" opacity=".9"><circle cx="120" cy="30" r="16"/><circle cx="300" cy="30" r="16"/><circle cx="450" cy="30" r="16"/><circle cx="600" cy="30" r="16"/><circle cx="780" cy="30" r="16"/></g>
+<g fill="#FFD98A" opacity=".16"><polygon points="120,30 20,560 240,560"/><polygon points="450,30 350,560 550,560"/><polygon points="780,30 660,560 880,560"/></g>
+<g fill="#1D1214"><circle cx="360" cy="260" r="14"/><path d="M340 280h40l8 70h-56Z"/><circle cx="540" cy="340" r="14"/><path d="M520 360h40l8 70h-56Z"/></g>
+<g fill="#F25C2A"><circle cx="365" cy="410" r="14"/><path d="M345 430h40l8 60h-56Z"/></g>
+<text x="450" y="312" fill="#ECEEE6" font-size="44" text-anchor="middle" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">FINAL</text>
+<text x="30" y="590" fill="#1D1214" font-size="40" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">KABADDI LEAGUE FINAL NIGHT</text></svg>

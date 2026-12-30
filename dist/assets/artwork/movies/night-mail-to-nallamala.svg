@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 900" role="img" aria-labelledby="t"><title id="t">Poster for Night Mail to Nallamala</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1f16"/><stop offset="1" stop-color="#22493a"/></linearGradient>
+<radialGradient id="hl"><stop offset="0" stop-color="#fff3c4"/><stop offset=".35" stop-color="#F4B03E" stop-opacity=".6"/><stop offset="1" stop-color="#F4B03E" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="900" fill="url(#g)"/>
+<g fill="#06130d"><polygon points="0,420 70,150 140,420"/><polygon points="60,520 150,200 240,520"/><polygon points="460,420 530,130 600,420"/><polygon points="380,540 470,240 560,540"/><polygon points="0,640 80,300 160,640"/><polygon points="440,660 520,330 600,660"/></g>
+<polygon points="300,430 -120,900 150,900" fill="#2c2a26"/><polygon points="300,430 720,900 450,900" fill="#2c2a26"/><polygon points="300,430 150,900 450,900" fill="#14120f"/>
+<g stroke="#8a8478" stroke-width="3"><line x1="300" y1="430" x2="190" y2="900"/><line x1="300" y1="430" x2="410" y2="900"/></g>
+<g stroke="#4b463d" stroke-width="6"><line x1="268" y1="520" x2="332" y2="520"/><line x1="250" y1="590" x2="350" y2="590"/><line x1="225" y1="690" x2="375" y2="690"/><line x1="190" y1="810" x2="410" y2="810"/></g>
+<circle cx="265" cy="470" r="90" fill="url(#hl)"/><circle cx="335" cy="470" r="90" fill="url(#hl)"/>
+<rect x="225" y="400" width="150" height="120" rx="22" fill="#a63a22"/><rect x="240" y="415" width="120" height="48" rx="8" fill="#1a1a18"/>
+<circle cx="262" cy="490" r="14" fill="#fff3c4"/><circle cx="338" cy="490" r="14" fill="#fff3c4"/>
+<rect x="215" y="520" width="170" height="14" fill="#2a1511"/>
+<rect x="0" y="560" width="600" height="60" fill="#d7e3da" opacity=".08"/>
+<text x="40" y="150" fill="#ECEEE6" font-size="64" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">NIGHT MAIL</text>
+<text x="40" y="205" fill="#F4B03E" font-size="40" font-family="Anybody, Impact, Arial Narrow, sans-serif" font-weight="800">TO NALLAMALA</text></svg>

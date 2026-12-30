@@ -1,0 +1,13 @@
+[
+  { "id": "vn-kanaka", "name": "Kanaka Screens Multiplex", "city": "Vijayawada", "kind": "Cinema", "screens": 3, "address": "Plot 12, Canal Bund Road, Vijayawada", "accessible": true },
+  { "id": "vn-bridge-talkies", "name": "Bridge Street Talkies", "city": "Vijayawada", "kind": "Cinema", "screens": 2, "address": "4 Bridge Street, Vijayawada", "accessible": false },
+  { "id": "vn-spindle", "name": "Spindle Cinemas", "city": "Guntur", "kind": "Cinema", "screens": 4, "address": "88 Spindle Market Road, Guntur", "accessible": true },
+  { "id": "vn-bluebird", "name": "Bluebird Cinemas", "city": "Hyderabad", "kind": "Cinema", "screens": 6, "address": "Level 3, Bluebird Plaza, Hyderabad", "accessible": true },
+  { "id": "vn-greenroom", "name": "Greenroom Cinemas", "city": "Bengaluru", "kind": "Cinema", "screens": 5, "address": "Block C, Greenroom Square, Bengaluru", "accessible": true },
+  { "id": "vn-marigold-lawns", "name": "Marigold Lawns", "city": "Hyderabad", "kind": "Event venue", "capacity": 2500, "address": "Lakeside Drive, Hyderabad", "accessible": true },
+  { "id": "vn-meridian-arena", "name": "Meridian Indoor Arena", "city": "Hyderabad", "kind": "Event venue", "capacity": 5000, "address": "Sports Enclave, Hyderabad", "accessible": true },
+  { "id": "vn-esplanade", "name": "Barrage Road Esplanade", "city": "Vijayawada", "kind": "Event venue", "capacity": 6000, "address": "Barrage Road, Vijayawada", "accessible": true },
+  { "id": "vn-mirchi-yard", "name": "Mirchi Yard Grounds", "city": "Guntur", "kind": "Event venue", "capacity": 3000, "address": "Market Yard Road, Guntur", "accessible": false },
+  { "id": "vn-lantern-hall", "name": "Lantern Hall", "city": "Bengaluru", "kind": "Event venue", "capacity": 450, "address": "17 Gaslight Lane, Bengaluru", "accessible": true },
+  { "id": "vn-veena-house", "name": "Veena House Auditorium", "city": "Bengaluru", "kind": "Event venue", "capacity": 800, "address": "9 Music Academy Road, Bengaluru", "accessible": true }
+]

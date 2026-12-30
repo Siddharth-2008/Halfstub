@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="t"><title id="t">Generic HALFSTUB artwork: two ticket halves on a warm background</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4B03E"/><stop offset="1" stop-color="#E86C8D"/></linearGradient></defs>
+<rect width="900" height="600" fill="url(#g)"/>
+<path fill="#F25C2A" d="M240 170H430A30 30 0 0 0 460 200V400A30 30 0 0 0 430 430H240A40 40 0 0 1 200 390V210A40 40 0 0 1 240 170Z" transform="rotate(-6 450 300)"/>
+<path fill="#1D1214" d="M490 200A30 30 0 0 0 520 170H640A40 40 0 0 1 680 210V390A40 40 0 0 1 640 430H520A30 30 0 0 0 490 400Z" transform="rotate(-2 580 300)"/>
+<g fill="#ECEEE6"><circle cx="472" cy="240" r="5"/><circle cx="472" cy="270" r="5"/><circle cx="472" cy="300" r="5"/><circle cx="472" cy="330" r="5"/><circle cx="472" cy="360" r="5"/></g></svg>
