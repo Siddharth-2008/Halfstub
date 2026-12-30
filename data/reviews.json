@@ -1,0 +1,122 @@
+[
+  {
+    "id": "rv-lighthouse-1",
+    "movieId": "mv-lighthouse",
+    "title": "Warm, funny and well paced",
+    "rating": 5,
+    "author": "Sample reviewer A",
+    "body": "The cast carries it. I would happily watch it again.",
+    "date": "2026-12-06",
+    "demo": true
+  },
+  {
+    "id": "rv-lighthouse-2",
+    "movieId": "mv-lighthouse",
+    "title": "Good, but a little long",
+    "rating": 4,
+    "author": "Sample reviewer B",
+    "body": "Strong first hour. The middle could lose ten minutes.",
+    "date": "2026-12-08",
+    "demo": true
+  },
+  {
+    "id": "rv-night-mail-1",
+    "movieId": "mv-night-mail",
+    "title": "Warm, funny and well paced",
+    "rating": 5,
+    "author": "Sample reviewer A",
+    "body": "The cast carries it. I would happily watch it again.",
+    "date": "2026-12-06",
+    "demo": true
+  },
+  {
+    "id": "rv-night-mail-2",
+    "movieId": "mv-night-mail",
+    "title": "Good, but a little long",
+    "rating": 4,
+    "author": "Sample reviewer B",
+    "body": "Strong first hour. The middle could lose ten minutes.",
+    "date": "2026-12-08",
+    "demo": true
+  },
+  {
+    "id": "rv-seventh-monsoon-1",
+    "movieId": "mv-seventh-monsoon",
+    "title": "Warm, funny and well paced",
+    "rating": 5,
+    "author": "Sample reviewer A",
+    "body": "The cast carries it. I would happily watch it again.",
+    "date": "2026-12-06",
+    "demo": true
+  },
+  {
+    "id": "rv-seventh-monsoon-2",
+    "movieId": "mv-seventh-monsoon",
+    "title": "Good, but a little long",
+    "rating": 4,
+    "author": "Sample reviewer B",
+    "body": "Strong first hour. The middle could lose ten minutes.",
+    "date": "2026-12-08",
+    "demo": true
+  },
+  {
+    "id": "rv-orbit-garage-1",
+    "movieId": "mv-orbit-garage",
+    "title": "Warm, funny and well paced",
+    "rating": 5,
+    "author": "Sample reviewer A",
+    "body": "The cast carries it. I would happily watch it again.",
+    "date": "2026-12-06",
+    "demo": true
+  },
+  {
+    "id": "rv-orbit-garage-2",
+    "movieId": "mv-orbit-garage",
+    "title": "Good, but a little long",
+    "rating": 4,
+    "author": "Sample reviewer B",
+    "body": "Strong first hour. The middle could lose ten minutes.",
+    "date": "2026-12-08",
+    "demo": true
+  },
+  {
+    "id": "rv-kitchen-wars-1",
+    "movieId": "mv-kitchen-wars",
+    "title": "Warm, funny and well paced",
+    "rating": 5,
+    "author": "Sample reviewer A",
+    "body": "The cast carries it. I would happily watch it again.",
+    "date": "2026-12-06",
+    "demo": true
+  },
+  {
+    "id": "rv-kitchen-wars-2",
+    "movieId": "mv-kitchen-wars",
+    "title": "Good, but a little long",
+    "rating": 4,
+    "author": "Sample reviewer B",
+    "body": "Strong first hour. The middle could lose ten minutes.",
+    "date": "2026-12-08",
+    "demo": true
+  },
+  {
+    "id": "rv-ninety-steps-1",
+    "movieId": "mv-ninety-steps",
+    "title": "Warm, funny and well paced",
+    "rating": 5,
+    "author": "Sample reviewer A",
+    "body": "The cast carries it. I would happily watch it again.",
+    "date": "2026-12-06",
+    "demo": true
+  },
+  {
+    "id": "rv-ninety-steps-2",
+    "movieId": "mv-ninety-steps",
+    "title": "Good, but a little long",
+    "rating": 4,
+    "author": "Sample reviewer B",
+    "body": "Strong first hour. The middle could lose ten minutes.",
+    "date": "2026-12-08",
+    "demo": true
+  }
+]

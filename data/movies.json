@@ -1,0 +1,177 @@
+[
+  {
+    "id": "mv-lighthouse",
+    "slug": "the-lighthouse-does-not-answer",
+    "title": "The Lighthouse Does Not Answer",
+    "language": "English",
+    "genres": [
+      "Mystery",
+      "Thriller"
+    ],
+    "runtimeMinutes": 124,
+    "certificate": "U/A 13+",
+    "releaseDate": "2026-11-27",
+    "status": "now-showing",
+    "cities": [
+      "Hyderabad",
+      "Bengaluru"
+    ],
+    "priceFrom": 190,
+    "synopsis": "A relief keeper reaches a remote lighthouse and finds the logbook written three days into the future. The radio works, but the mainland never replies.",
+    "director": "Marit Solheim-Rao",
+    "cast": [
+      "Jonah Pellerin",
+      "Radhika Bhimavarapu",
+      "Tomas Ekwueme"
+    ],
+    "poster": "assets/artwork/movies/lighthouse-does-not-answer.svg",
+    "posterAlt": "Poster: a striped lighthouse on a rock at night, its amber beam sweeping across dark water under a crescent moon.",
+    "rating": 4.2
+  },
+  {
+    "id": "mv-night-mail",
+    "slug": "night-mail-to-nallamala",
+    "title": "Night Mail to Nallamala",
+    "language": "Telugu",
+    "genres": [
+      "Adventure",
+      "Comedy"
+    ],
+    "runtimeMinutes": 138,
+    "certificate": "U",
+    "releaseDate": "2026-12-04",
+    "status": "now-showing",
+    "cities": [
+      "Vijayawada",
+      "Guntur",
+      "Hyderabad"
+    ],
+    "priceFrom": 150,
+    "synopsis": "A postal clerk, a retired signalman and a runaway bride share one compartment on the last mail train through the forest. By morning, the parcel they are guarding has been swapped twice.",
+    "director": "Sridhar Kommisetty",
+    "cast": [
+      "Nagamani Gollapudi",
+      "Venu Kasturi",
+      "Pooja Annavarapu"
+    ],
+    "poster": "assets/artwork/movies/night-mail-to-nallamala.svg",
+    "posterAlt": "Poster: a red steam-era train with glowing amber headlights rushing down converging rails through a dark pine forest.",
+    "rating": 4.3
+  },
+  {
+    "id": "mv-seventh-monsoon",
+    "slug": "seventh-monsoon",
+    "title": "Seventh Monsoon",
+    "language": "Hindi",
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "runtimeMinutes": 151,
+    "certificate": "U/A 13+",
+    "releaseDate": "2026-12-11",
+    "status": "upcoming",
+    "cities": [
+      "Hyderabad",
+      "Bengaluru"
+    ],
+    "priceFrom": 220,
+    "synopsis": "Two strangers share an umbrella during one rainy season and agree to meet again at the same bus stop every year. The film follows the seven monsoons that followed.",
+    "director": "Devika Rangnekar-Iyer",
+    "cast": [
+      "Armaan Telkar",
+      "Suhana Pochampally",
+      "Kiran Dhulipala"
+    ],
+    "poster": "assets/artwork/movies/seventh-monsoon.svg",
+    "posterAlt": "Poster: seven umbrellas in an arc of gold, cream, orange and black against a rain-streaked rose background.",
+    "rating": 4.0
+  },
+  {
+    "id": "mv-orbit-garage",
+    "slug": "orbit-garage",
+    "title": "Orbit Garage",
+    "language": "English",
+    "genres": [
+      "Science fiction",
+      "Family",
+      "Comedy"
+    ],
+    "runtimeMinutes": 112,
+    "certificate": "U",
+    "releaseDate": "2026-11-20",
+    "status": "now-showing",
+    "cities": [
+      "Vijayawada",
+      "Hyderabad",
+      "Bengaluru"
+    ],
+    "priceFrom": 170,
+    "synopsis": "A mechanic who repairs scooters is handed a broken satellite by mistake. Her garage becomes the only repair shop between Earth and a very impatient moon.",
+    "director": "Hollis Varkey",
+    "cast": [
+      "Lena Abraham-Dutta",
+      "Prakash Gundlapalli",
+      "Ines Valdivia"
+    ],
+    "poster": "assets/artwork/movies/orbit-garage.svg",
+    "posterAlt": "Poster: a teal planet circled by black orbit rings above the striped door of a garage, with an orange wrench floating beside it.",
+    "rating": 4.1
+  },
+  {
+    "id": "mv-kitchen-wars",
+    "slug": "kaveri-kitchen-wars",
+    "title": "Kaveri Kitchen Wars",
+    "language": "Kannada",
+    "genres": [
+      "Comedy"
+    ],
+    "runtimeMinutes": 129,
+    "certificate": "U",
+    "releaseDate": "2026-12-04",
+    "status": "now-showing",
+    "cities": [
+      "Bengaluru"
+    ],
+    "priceFrom": 180,
+    "synopsis": "Two rival restaurants share a wall and a water supply. When a food critic announces a visit, both kitchens spend one night trying to sabotage and rescue each other.",
+    "director": "Nandini Hosahalli",
+    "cast": [
+      "Chandru Mayasandra",
+      "Shruti Karekatte",
+      "Basavaraj Tumkur-Nair"
+    ],
+    "poster": "assets/artwork/movies/kaveri-kitchen-wars.svg",
+    "posterAlt": "Poster: a red and yellow split background with a white pot lid, a black frying pan and two crossed spatulas.",
+    "rating": 3.9
+  },
+  {
+    "id": "mv-ninety-steps",
+    "slug": "ninety-steps-down",
+    "title": "Ninety Steps Down",
+    "language": "Tamil",
+    "genres": [
+      "Horror",
+      "Thriller"
+    ],
+    "runtimeMinutes": 118,
+    "certificate": "A",
+    "releaseDate": "2026-12-18",
+    "status": "upcoming",
+    "cities": [
+      "Bengaluru",
+      "Hyderabad"
+    ],
+    "priceFrom": 200,
+    "synopsis": "A surveyor counts the steps of an old stepwell for a restoration report and always reaches ninety. On the fourth visit the count comes out one higher.",
+    "director": "Karthikeyan Vellanki",
+    "cast": [
+      "Mythili Sundararajan",
+      "Ravi Annamacharya",
+      "Dhanya Kollipara"
+    ],
+    "poster": "assets/artwork/movies/ninety-steps-down.svg",
+    "posterAlt": "Poster: a grey stone staircase descending in perspective toward a small glowing orange doorway, with the word DOWN in large orange letters.",
+    "rating": 3.8
+  }
+]
