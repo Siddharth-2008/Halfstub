@@ -3,6 +3,7 @@
   "version": "4.0.0",
   "private": true,
   "type": "module",
+  "homepage": "https://Siddharth-2008.github.io/Halfstub",
   "description": "HALFSTUB Module 4: React, TypeScript and an interactive 3D auditorium. Frontend-only academic project PS-25.",
   "scripts": {
     "dev": "vite",
@@ -12,7 +13,9 @@
     "build:core": "tsc -p tsconfig.core.json",
     "test:unit": "npm run build:core && node --test tests/unit.test.mjs",
     "test:e2e": "node tests/e2e.test.mjs",
-    "check": "npm run typecheck && npm run build && npm run test:unit && npm run test:e2e"
+    "check": "npm run typecheck && npm run build && npm run test:unit && npm run test:e2e",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
